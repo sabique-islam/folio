@@ -12,7 +12,8 @@ export function normalizeSettings(raw) {
     theme: Object.hasOwn(palettes, input.theme) ? input.theme : defaults.theme,
     font: Object.hasOwn(fonts, input.font) ? input.font : defaults.font,
     size: sizes.includes(input.size) ? input.size : defaults.size,
-    accent: typeof input.accent === 'string' && ACCENT.test(input.accent) ? input.accent : ''
+    accent: typeof input.accent === 'string' && ACCENT.test(input.accent) ? input.accent : '',
+    hideAi: Boolean(input.hideAi)
   };
 }
 
