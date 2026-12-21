@@ -1,0 +1,27 @@
+@media screen and (forced-colors: none) {
+  html[data-folio] :is(#notion-app, .notion-app-inner, .notion-frame, .notion-topbar) {
+    background-color: var(--folio-base) !important;
+    color: var(--folio-ink) !important;
+  }
+
+  html[data-folio] .notion-sidebar-container {
+    background-color: var(--folio-side) !important;
+  }
+
+  html[data-folio] .notion-page-content a.notion-link-token:not(.notion-highlight) {
+    color: var(--folio-accent) !important;
+    text-underline-offset: 0.18em;
+  }
+
+  html[data-folio] .notion-page-content ::selection {
+    background: color-mix(in srgb, var(--folio-accent) 32%, transparent);
+  }
+
+  html[data-folio-font] :is(.notion-page-content, .notion-page-block h1) {
+    font-family: var(--folio-font) !important;
+  }
+
+  html[data-folio-size] .notion-page-content {
+    font-size: var(--folio-size) !important;
+  }
+}

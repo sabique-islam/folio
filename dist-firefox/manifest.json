@@ -1,0 +1,66 @@
+{
+  "manifest_version": 3,
+  "name": "Folio for Notion",
+  "version": "1.0.3",
+  "description": "Twelve local palettes and adjustable typography for Notion pages.",
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://app.notion.com/*",
+    "https://www.notion.so/*",
+    "https://notion.so/*",
+    "https://*.notion.site/*"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "action": {
+    "default_title": "Folio for Notion",
+    "default_popup": "popup/index.html",
+    "default_icon": {
+      "16": "assets/icons/icon16.png",
+      "32": "assets/icons/icon32.png",
+      "48": "assets/icons/icon48.png",
+      "128": "assets/icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "assets/icons/icon16.png",
+    "32": "assets/icons/icon32.png",
+    "48": "assets/icons/icon48.png",
+    "128": "assets/icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://app.notion.com/*",
+        "https://www.notion.so/*",
+        "https://notion.so/*",
+        "https://*.notion.site/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content/notion-tokens.css",
+        "content/notion-page.css"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "folio-notion@extensions.local",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}

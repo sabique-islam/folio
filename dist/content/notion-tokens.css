@@ -1,0 +1,125 @@
+@media screen and (forced-colors: none) {
+  html[data-folio]:has(#notion-app),
+  html[data-folio] :is(.notion-light-theme, .notion-dark-theme, #notion-app, .notion-app-inner) {
+    color-scheme: var(--folio-scheme) !important;
+
+    --f-blu: light-dark(#205fa7, #84beff);
+    --c-bluTexPri: color-mix(in srgb, var(--f-blu) 75%, var(--folio-ink)) !important;
+    --c-bluTexSec: var(--f-blu) !important;
+    --c-bluBacPri: color-mix(in srgb, var(--f-blu) 6%, var(--folio-base)) !important;
+    --c-bluBacSec: color-mix(in srgb, var(--f-blu) 13%, var(--folio-base)) !important;
+    --c-bluBacTer: color-mix(in srgb, var(--f-blu) 22%, var(--folio-base)) !important;
+
+    --f-bro: light-dark(#865439, #e9b899);
+    --c-broTexPri: color-mix(in srgb, var(--f-bro) 75%, var(--folio-ink)) !important;
+    --c-broTexSec: var(--f-bro) !important;
+    --c-broBacPri: color-mix(in srgb, var(--f-bro) 6%, var(--folio-base)) !important;
+    --c-broBacSec: color-mix(in srgb, var(--f-bro) 13%, var(--folio-base)) !important;
+    --c-broBacTer: color-mix(in srgb, var(--f-bro) 22%, var(--folio-base)) !important;
+
+    --f-gra: light-dark(#666666, #c2c2c2);
+    --c-graTexPri: color-mix(in srgb, var(--f-gra) 75%, var(--folio-ink)) !important;
+    --c-graTexSec: var(--f-gra) !important;
+    --c-graBacPri: color-mix(in srgb, var(--f-gra) 6%, var(--folio-base)) !important;
+    --c-graBacSec: color-mix(in srgb, var(--f-gra) 13%, var(--folio-base)) !important;
+    --c-graBacTer: color-mix(in srgb, var(--f-gra) 22%, var(--folio-base)) !important;
+
+    --f-gre: light-dark(#257345, #82d4a3);
+    --c-greTexPri: color-mix(in srgb, var(--f-gre) 75%, var(--folio-ink)) !important;
+    --c-greTexSec: var(--f-gre) !important;
+    --c-greBacPri: color-mix(in srgb, var(--f-gre) 6%, var(--folio-base)) !important;
+    --c-greBacSec: color-mix(in srgb, var(--f-gre) 13%, var(--folio-base)) !important;
+    --c-greBacTer: color-mix(in srgb, var(--f-gre) 22%, var(--folio-base)) !important;
+
+    --f-ora: light-dark(#a5480a, #ffb276);
+    --c-oraTexPri: color-mix(in srgb, var(--f-ora) 75%, var(--folio-ink)) !important;
+    --c-oraTexSec: var(--f-ora) !important;
+    --c-oraBacPri: color-mix(in srgb, var(--f-ora) 6%, var(--folio-base)) !important;
+    --c-oraBacSec: color-mix(in srgb, var(--f-ora) 13%, var(--folio-base)) !important;
+    --c-oraBacTer: color-mix(in srgb, var(--f-ora) 22%, var(--folio-base)) !important;
+
+    --f-pin: light-dark(#a72a64, #ff9cc9);
+    --c-pinTexPri: color-mix(in srgb, var(--f-pin) 75%, var(--folio-ink)) !important;
+    --c-pinTexSec: var(--f-pin) !important;
+    --c-pinBacPri: color-mix(in srgb, var(--f-pin) 6%, var(--folio-base)) !important;
+    --c-pinBacSec: color-mix(in srgb, var(--f-pin) 13%, var(--folio-base)) !important;
+    --c-pinBacTer: color-mix(in srgb, var(--f-pin) 22%, var(--folio-base)) !important;
+
+    --f-pur: light-dark(#7442aa, #c5a4ff);
+    --c-purTexPri: color-mix(in srgb, var(--f-pur) 75%, var(--folio-ink)) !important;
+    --c-purTexSec: var(--f-pur) !important;
+    --c-purBacPri: color-mix(in srgb, var(--f-pur) 6%, var(--folio-base)) !important;
+    --c-purBacSec: color-mix(in srgb, var(--f-pur) 13%, var(--folio-base)) !important;
+    --c-purBacTer: color-mix(in srgb, var(--f-pur) 22%, var(--folio-base)) !important;
+
+    --f-red: light-dark(#b33232, #ff9292);
+    --c-redTexPri: color-mix(in srgb, var(--f-red) 75%, var(--folio-ink)) !important;
+    --c-redTexSec: var(--f-red) !important;
+    --c-redBacPri: color-mix(in srgb, var(--f-red) 6%, var(--folio-base)) !important;
+    --c-redBacSec: color-mix(in srgb, var(--f-red) 13%, var(--folio-base)) !important;
+    --c-redBacTer: color-mix(in srgb, var(--f-red) 22%, var(--folio-base)) !important;
+
+    --f-tea: light-dark(#126d72, #79d9d5);
+    --c-teaTexPri: color-mix(in srgb, var(--f-tea) 75%, var(--folio-ink)) !important;
+    --c-teaTexSec: var(--f-tea) !important;
+    --c-teaBacPri: color-mix(in srgb, var(--f-tea) 6%, var(--folio-base)) !important;
+    --c-teaBacSec: color-mix(in srgb, var(--f-tea) 13%, var(--folio-base)) !important;
+    --c-teaBacTer: color-mix(in srgb, var(--f-tea) 22%, var(--folio-base)) !important;
+
+    --f-yel: light-dark(#885c08, #eeca72);
+    --c-yelTexPri: color-mix(in srgb, var(--f-yel) 75%, var(--folio-ink)) !important;
+    --c-yelTexSec: var(--f-yel) !important;
+    --c-yelBacPri: color-mix(in srgb, var(--f-yel) 6%, var(--folio-base)) !important;
+    --c-yelBacSec: color-mix(in srgb, var(--f-yel) 13%, var(--folio-base)) !important;
+    --c-yelBacTer: color-mix(in srgb, var(--f-yel) 22%, var(--folio-base)) !important;
+
+    --f-mid: color-mix(in srgb, var(--folio-ink) 72%, var(--folio-base));
+    --f-soft: color-mix(in srgb, var(--folio-ink) 58%, var(--folio-base));
+    --f-edge: color-mix(in srgb, var(--folio-ink) 16%, var(--folio-base));
+    --f-hover: color-mix(in srgb, var(--folio-ink) 8%, transparent);
+    --f-panel: color-mix(in srgb, var(--folio-ink) 6%, var(--folio-base));
+
+    --c-bacPri: var(--folio-base) !important;
+    --c-texInvPri: var(--folio-base) !important;
+    --c-icoInvPri: var(--folio-base) !important;
+    --c-calIteBac: var(--folio-base) !important;
+    --cd-boaIteDefBac: var(--folio-base) !important;
+    --cd-colGalPreCarBac: var(--folio-base) !important;
+    --c-bacSec: var(--folio-side) !important;
+    --cd-codBloBac: var(--folio-side) !important;
+    --c-codStiBloBac: var(--folio-side) !important;
+    --cd-tabHeaRowColBac: var(--folio-side) !important;
+    --c-texPri: var(--folio-ink) !important;
+    --c-icoPri: var(--folio-ink) !important;
+    --c-bacAccPri: var(--folio-ink) !important;
+    --c-regEmoCol: var(--folio-ink) !important;
+    --c-texAccPri: var(--folio-accent) !important;
+    --c-icoAccPri: var(--folio-accent) !important;
+    --c-borAccPri: var(--folio-accent) !important;
+    --c-texSec: var(--f-mid) !important;
+    --c-icoSec: var(--f-mid) !important;
+    --c-sidSecCol: var(--f-mid) !important;
+    --c-texTer: var(--f-soft) !important;
+    --c-icoTer: var(--f-soft) !important;
+    --c-borPri: var(--f-edge) !important;
+    --c-tabFroFilDivCol: var(--f-edge) !important;
+    --c-bacTer: var(--f-panel) !important;
+    --c-bacInt: var(--f-panel) !important;
+    --c-borSec: var(--f-panel) !important;
+    --c-bacEle: var(--f-panel) !important;
+    --c-popBac: var(--f-panel) !important;
+    --ca-bacIntTra: var(--f-hover) !important;
+    --ca-bacTerTra: var(--f-hover) !important;
+    --ca-sidIteSelBac: var(--f-hover) !important;
+    --ca-butHovBac: var(--f-hover) !important;
+    --ca-tabRowHovBac: var(--f-hover) !important;
+    --ca-borSecTra: var(--f-hover) !important;
+    --ca-bacSecTra: color-mix(in srgb, var(--folio-ink) 4%, transparent) !important;
+    --ca-borPriTra: color-mix(in srgb, var(--folio-ink) 15%, transparent) !important;
+    --ca-borStrTra: color-mix(in srgb, var(--folio-ink) 28%, transparent) !important;
+    --ca-popWaxPapBac: color-mix(in srgb, var(--f-panel) 96%, transparent) !important;
+    --c-borStr: color-mix(in srgb, var(--folio-ink) 25%, var(--folio-base)) !important;
+    --c-texDis: color-mix(in srgb, var(--folio-ink) 44%, var(--folio-base)) !important;
+    --c-icoDis: var(--c-texDis) !important;
+  }
+}
