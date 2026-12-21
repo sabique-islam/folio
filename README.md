@@ -39,7 +39,7 @@ Run `npm run build`. Open about:debugging#/runtime/this-firefox and select Load 
 ## Using Folio
 Select Folio for Notion from the Extensions menu. Open Notion tabs pick up the current palette without a manual refresh. Settings are local to each browser.
 
-Paper is the initial palette. The switch restores native appearance while keeping your choices. Reset all restores Paper with original typography. A new palette resets the link override.
+Paper is the initial palette. The switch restores native appearance while keeping your choices. Hide Ask Notion AI removes the Ask Notion AI bar without changing the palette. Reset all restores Paper with original typography. A new palette resets the link override.
 
 ## Scope
 
