@@ -2,6 +2,7 @@ import { STYLE_KEYS, resolveAppearance } from '../shared/settings.js';
 
 export function applySettings(root, raw) {
   const appearance = resolveAppearance(raw);
+  root.toggleAttribute('data-folio-hide-ai', appearance.settings.hideAi);
   if (!appearance.enabled) {
     root.removeAttribute('data-folio');
     root.removeAttribute('data-folio-font');
