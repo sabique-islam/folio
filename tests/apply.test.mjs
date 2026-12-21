@@ -34,6 +34,14 @@ test('enabled Paper settings write Folio tokens onto the root', () => {
   assert.equal(root.attributes.has('data-folio-size'), false);
 });
 
+test('hiding Ask Notion AI survives turning the theme off', () => {
+  const root = createRoot();
+  applySettings(root, { enabled: false, hideAi: true });
+  assert.equal(root.dataset.folio, undefined);
+  assert.equal(root.properties.size, 0);
+  assert.equal(root.attributes.has('data-folio-hide-ai'), true);
+});
+
 test('disabled settings clear Folio attributes and tokens', () => {
   const root = createRoot();
   applySettings(root, { enabled: true, theme: 'OLED', font: 'Serif', size: 20, accent: '' });

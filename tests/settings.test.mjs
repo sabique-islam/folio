@@ -38,6 +38,12 @@ test('valid custom accent and dark palette resolve page tokens', () => {
   assert.match(appearance.vars.font, /Georgia/);
 });
 
+test('Ask Notion AI stays visible unless the hide switch is on', () => {
+  assert.equal(normalizeSettings(undefined).hideAi, false);
+  assert.equal(normalizeSettings({ hideAi: true }).hideAi, true);
+  assert.equal(normalizeSettings({ hideAi: 'yes' }).hideAi, true);
+});
+
 test('disabled settings skip page tokens', () => {
   const appearance = resolveAppearance({ ...defaults, enabled: false, theme: 'Ink' });
   assert.equal(appearance.enabled, false);
