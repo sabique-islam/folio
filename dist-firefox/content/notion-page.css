@@ -1,3 +1,12 @@
+html[data-folio-hide-ai] :is(
+  .agent-activation-omnibar,
+  .notion-ai-button,
+  .notion-assistant-corner-origin-container,
+  [aria-label='Ask Notion AI']
+) {
+  display: none !important;
+}
+
 @media screen and (forced-colors: none) {
   html[data-folio] :is(#notion-app, .notion-app-inner, .notion-frame, .notion-topbar) {
     background-color: var(--folio-base) !important;

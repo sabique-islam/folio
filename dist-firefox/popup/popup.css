@@ -147,6 +147,7 @@ button {
 }
 
 fieldset label,
+.ai-row,
 footer {
   min-height: 36px;
   border-top: 1px dotted #111;

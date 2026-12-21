@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Folio for Notion",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Twelve local palettes and adjustable typography for Notion pages.",
   "permissions": [
     "storage",

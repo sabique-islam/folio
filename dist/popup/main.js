@@ -40,6 +40,7 @@ function render() {
   el('font').value = font;
   el('size').value = size;
   el('accent').value = vars.link;
+  el('hideAi').checked = state.hideAi;
   el('status').textContent = enabled ? `${theme} · Saved locally` : 'Using Notion defaults';
 }
 
@@ -61,6 +62,7 @@ el('enabled').onchange = (event) => save({ enabled: event.target.checked });
 el('font').onchange = (event) => save({ font: event.target.value });
 el('size').onchange = (event) => save({ size: Number(event.target.value) });
 el('accent').onchange = (event) => save({ accent: event.target.value });
+el('hideAi').onchange = (event) => save({ hideAi: event.target.checked });
 el('clear').onclick = () => save({ accent: '' });
 el('reset').onclick = () => save(defaults);
 

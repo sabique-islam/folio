@@ -30,7 +30,8 @@
     theme: "Paper",
     font: "Original",
     size: 0,
-    accent: ""
+    accent: "",
+    hideAi: false
   };
 
   // src/shared/settings.js
@@ -44,7 +45,8 @@
       theme: Object.hasOwn(palettes, input.theme) ? input.theme : defaults.theme,
       font: Object.hasOwn(fonts, input.font) ? input.font : defaults.font,
       size: sizes.includes(input.size) ? input.size : defaults.size,
-      accent: typeof input.accent === "string" && ACCENT.test(input.accent) ? input.accent : ""
+      accent: typeof input.accent === "string" && ACCENT.test(input.accent) ? input.accent : "",
+      hideAi: Boolean(input.hideAi)
     };
   }
   function resolveAppearance(raw) {
@@ -70,6 +72,7 @@
   // src/content/apply.js
   function applySettings(root2, raw) {
     const appearance = resolveAppearance(raw);
+    root2.toggleAttribute("data-folio-hide-ai", appearance.settings.hideAi);
     if (!appearance.enabled) {
       root2.removeAttribute("data-folio");
       root2.removeAttribute("data-folio-font");

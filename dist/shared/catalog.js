@@ -29,5 +29,6 @@ export const defaults = {
   theme: 'Paper',
   font: 'Original',
   size: 0,
-  accent: ''
+  accent: '',
+  hideAi: false
 };
